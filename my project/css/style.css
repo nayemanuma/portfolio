@@ -1,0 +1,16 @@
+.hidden-content {
+    display: none;
+    transition: all 0.3s ease;
+}
+
+.highlight {
+    font-weight: bold;
+    color: darkred; 
+    
+}
+.hr {
+    border: 2px solid #000; 
+}
+.scard-text {
+    font-size: 15px;
+}

@@ -1,0 +1,271 @@
+body {
+    background: #F0F0F6;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    font-size: 15px;
+}
+.left_body {
+    background: #FFFFFF;
+    padding: 30px;
+}
+.pro1{
+    background-color: #F0F0F6;
+}
+.profile_info .online{
+   position: relative;
+}
+.dot{
+    position: absolute;
+    right: -2px;
+    bottom: 60px;
+    background-color: #7EB942;
+    border-radius: 50%;
+    height: 16px;
+    width: 16px;
+} 
+.social_links a .icon_label {
+    font-size: 14px;
+    margin-left: 3px;
+    background-color: #FFB400;
+    padding: 5px 6px;
+    color: #2B2B2B;
+    border-radius: 50%;
+}
+.contact_info{
+
+}
+.available {
+    color: #7EB942;
+    
+}
+.progress {
+    height: 12px;
+}
+
+.box_Icon {
+    width: 15px;
+    height: 15px;
+    
+}
+.progress_label {
+    font-size: 15px;
+}
+.e_skills {
+    margin: -5px;
+    margin-left: 20px;
+    /* color: #767676; */
+    font-size: 15px;
+}
+.extra_skills ul {
+  padding: 0;
+}
+
+.skill-item {
+    padding-top: 10px;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.skill-item .box_Icon {
+  width: 15px;
+  height: 15px;
+}
+.btn{
+    border-radius:0px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+.banner_title {
+    font-size: 44px;
+}
+.banner_content {
+    font-size: 15px;
+}
+.mid_body {
+    position: relative;
+}
+.d1, .d2 , .d3 , .d4 , .d5 , .d6 , .d7 {
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    position: absolute;
+    
+}
+.d1 {
+    border: 2px solid #FFB400;
+    top: 19px;
+    right: 696px;
+}
+.d2 {
+    border: 2px solid #FFB400;
+    top: 275px;
+    right: 240px;
+}
+.d3 {
+    border: 2px solid #0047FFCC;
+    top: 240px;
+    right: 432px;
+    border-radius: 0%;
+    transform: rotate(45deg);
+}
+.d4 {
+    border: 2px solid #05FF00CC;
+    top: 40px;
+    right: 335px;
+    /* width: 0; */
+      /* height: 0;
+      border-left: 50px solid transparent;
+      border-right: 50px solid transparent;
+      border-bottom: 100px solid;
+      border-radius: 0%; */
+    
+}
+.d5 {
+    border: 2px solid #05FF00CC;
+    top: 335px;
+    right: 650px;
+}
+.d6 {
+    top: 320px;
+    right: 25px;
+    
+}
+.d7 {
+    border: 2px solid #FFB400;
+    top: 67px;
+    right: 57px;
+     border-radius: 0%;
+    transform: rotate(45deg);
+}
+.left_body{
+    background-color: #FAFAFA;
+}
+.contrast_icon{
+    margin-bottom: 150px;
+}
+.left_body .info_icons ul a li {
+    color: #767676;
+    font-size: 14px;
+}
+.left_body .info_icons ul li {
+    margin-bottom: 65px;
+    padding: 6px;
+    width: 40px;
+    height: 40px;
+    opacity: 1;
+    background: #F0F0F6;
+    border-radius: 50%;
+    transition: 0.3s;
+
+    
+}
+.left_body .info_icons ul li:hover {
+    background: #FFB400;
+    transition: 0.3s;
+}
+.left_body .info_icons ul li:hover {
+    color: #2B2B2B ;
+    transition: 0.3s;
+
+}
+.common_text{
+    font-size: 15px;
+    color: #767676;
+    padding: 0px 132px !important;
+}
+.item1{
+    
+    padding: 25px;
+    background:#FFFFFF ;
+    height: 200px;
+
+}
+.adv_icn {
+    font-size: 12px;
+}
+/* price bpdy */
+.price_body{
+    
+    
+}
+.silver{
+  padding-top: 42px;
+}
+.duration{
+    font-size: 15px;
+    color: #2B2B2B;
+}
+.common_text2{
+    font-size: 15px;
+    color: #767676;
+}
+.price1{
+    margin-right:20px ;
+    padding-bottom: 30px;
+    background: #FAFAFA;
+    transition: all linear 0.3s;
+
+}
+
+.price1 ul, .price1 p {
+    padding: 0px 14px;
+}
+.price1:hover{
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.order_button{
+    color: #2B2B2B;
+    border: none;
+    margin: 15px auto ;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3);
+    border-radius: 30px;
+    transition: all linear 0.3s;
+
+    
+}
+.price1:hover .order_button{
+    background-color: #FFB400;
+    color: #2B2B2B;
+    transition: 0.3s;
+}
+.popularity {
+    color: #2B2B2B;
+    font-size: 15px;
+    font-weight: 400;
+    transition: all linear 0.3s;
+}
+.price1:hover .popularity {
+    background-color: #FFB400;
+    color: #2B2B2B;
+    transition: 0.3s;
+}
+.slider_card {
+    background-color: #FFFFFF;
+    margin-bottom: 15px;
+    margin-left: 10px;
+    /* height: 320px;
+     */
+     /* width: 239px; */
+}   
+.author_work {
+    font-size: 13px;
+    color: #767676;
+}
+.slick-dots li button:before {
+    background: #ffb400;
+    border-radius: 55%;
+    width: 8px;
+    height: 8px;
+}
+.uni1{
+    font-weight: 400;
+    font-size: 10px;
+    padding: 3px;
+}
